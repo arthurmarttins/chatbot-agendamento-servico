@@ -1,0 +1,21 @@
+Arquivos de ambiente e segredos
+.env
+db.sqlite3
+
+Arquivos de cache e de compilação
+pycache/
+*.pyc
+*.pyo
+*.pyd
+
+Pastas de ambiente virtual
+venv/
+venv-wsl/
+
+Arquivos gerados pelo sistema
+.vscode/
+.idea/
+.DS_Store
+
+Arquivos de migrações que podem dar conflito
+agendamento/migrations/
